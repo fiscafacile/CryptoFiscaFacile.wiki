@@ -3,16 +3,82 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Plateforme | CSV | API |
 | ---- | ---- | ---- |
 | AscendEX (ex-BitMax) |  | |
+| Bibox |  | |
 | Binance | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/)<br>peut être amélioré pour ajouter des frais de retrait | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Bitbay |  | |
+| Bitcoin.com |  | |
 | Bitfinex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Bitflyer |  | |
+| Bitforex |  | |
+| Bithumb |  | |
+| Bitmart |  | |
+| Bitmex |  | |
+| Bitpanda |  | |
+| Bitrue |  | |
+| Bitstamp |  | |
 | Bittrex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les dépots/retraits | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les transactions liées à des assets délistés |
+| Blockchain.com (ex blockchain.info) |  | |
+| BTC markets |  | |
+| Bybit |  | |
+| CEX.io |  | |
+| Coinbase | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Coinbase Pro |  | |
+| Coin Bene |  | |
+| Coinex |  | |
+| Coinlist |  | |
+| Coinmama |  | |
+| Coinmetro |  | |
+| Coinspot |  | |
+| Cross.io |  | |
+| Crex24 |  | |
+| Crypterium |  | |
 | Crypto.com App | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | Crypto.com Exchange | [![Dispo](https://img.shields.io/badge/Dispo-Partielle-yellow.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/)<br>Manipulation spéciale pour avoir toutes les infos. | [![Dispo](https://img.shields.io/badge/Dispo-Partielle-yellow.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>Les dépots/retraits demandent une autorisation de clé API particulière.<br>Les temps d'accès aux Spot Trades sont long.<br>Indisponibilité des Stakes/Syndicate/Supercharger. |
-| Coinbase| [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Cryptonator |  | |
+| Deribit |  | |
+| eToro |  | |
+| FTX |  | |
+| Gate.io |  | |
+| Gatehub |  | |
+| Gemini |  | |
+| Graviex |  | |
+| Huobi Global |  | |
+| HitBTC |  | |
+| IDAX |  | |
+| IDEX |  | |
+| Korbit |  | |
 | Kraken | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
-| Local Bitcoin | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Kucoin |  | |
+| Kyber Network |  | |
+| Latoken |  | |
 | Ledger Live | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| Liquid |  | |
+| Litebit |  | |
+| Local Bitcoin | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Luno |  | |
+| Lykke |  | |
+| Mercatox |  | |
+| Monolith |  | |
+| Mtgox |  | |
+| Myetherwallet |  | |
+| OKcoin |  | |
+| OKEX |  | |
+| PAXOS |  | |
+| Phemex |  | |
+| Poloniex |  | |
+| Prime XBT |  | |
+| qTrade |  | |
 | Revolut | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| Skrill |  | |
+| Stex |  | |
+| Swipe |  | |
+| Swissborg |  | |
+| TXbit |  | |
+| Upbit |  | |
+| Uphold |  | |
+| Wirex |  | |
+| Xapo |  | |
+| Yobit |  | |
 
 | Blockchain | API |
 | ---- | ---- |
