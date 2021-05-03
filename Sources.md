@@ -82,5 +82,11 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 
 | Blockchain | API |
 | ---- | ---- |
+| ADA | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | BTC | [![Dispo](https://img.shields.io/badge/Explorer-blockchain.com-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
 | ETH | [![Dispo](https://img.shields.io/badge/Explorer-etherscan.io-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
+| EOS | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| KMD | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| VET | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| XLM | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| XTZ | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
