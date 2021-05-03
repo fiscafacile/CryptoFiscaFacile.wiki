@@ -89,4 +89,4 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | KMD | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | VET | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | XLM | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
-| XTZ | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| XTZ | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | 
