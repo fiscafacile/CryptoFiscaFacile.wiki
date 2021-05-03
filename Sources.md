@@ -84,13 +84,13 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 
 | Blockchain | API |
 | ---- | ---- |
-| ADA | | |
-| BSC | | |
-| BTC | [![Dispo](https://img.shields.io/badge/Explorer-blockchain.com-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
-| CRO | | |
-| EOS | | |
-| ETH | [![Dispo](https://img.shields.io/badge/Explorer-etherscan.io-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
-| KMD | | |
-| VET | | |
-| XLM | | |
-| XTZ | | |
+| ADA (Cardano) | | |
+| BSC (Binance Smart Chain) | | |
+| BTC (Bitcoin) | [![Dispo](https://img.shields.io/badge/Explorer-blockchain.com-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
+| CRO (Crypto.org Native Blockchain| | |
+| EOS (EOS blockchain) | | |
+| ETH (Ethereum) | [![Dispo](https://img.shields.io/badge/Explorer-etherscan.io-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
+| KMD (Komodo) | | |
+| VET (Thor) | | |
+| XLM (Stellar) | | |
+| XTZ (Tezos) | | |
