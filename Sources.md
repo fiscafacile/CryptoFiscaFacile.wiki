@@ -2,6 +2,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 
 | Plateforme | CSV | API |
 | ---- | ---- | ---- |
+| AscendEX (ex-BitMax) |  | |
 | Binance | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/)<br>peut être amélioré pour ajouter des frais de retrait | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
 | Bitfinex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
 | Bittrex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les dépots/retraits | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les transactions liées à des assets délistés |
