@@ -1,6 +1,6 @@
 Voila une liste des sources connues avec leur prise en charge par l'outil.
 
-| Plateforme | CSV | API |
+| Plateforme | CSV | API | Votes |
 | ---- | ---- | ---- |
 | AscendEX (ex-BitMax) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | Bibox | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
