@@ -61,7 +61,8 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Mercatox | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | Monolith | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | Mtgox | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
-| Myetherwallet | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| Mycelium | [![Support](https://img.shields.io/badge/support-d%C3%A9pr%C3%A9ci%C3%A9-red)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| MyEtherwallet | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | OKcoin | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | OKEX | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | PAXOS | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
