@@ -91,6 +91,6 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | EOS (EOS blockchain) | | |
 | ETH (Ethereum) | [![Dispo](https://img.shields.io/badge/Explorer-etherscan.io-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
 | KMD (Komodo) | | |
-| VET (VEChainThor) | | |
+| VET (VeChainThor) | | |
 | XLM (Stellar) | | |
 | XTZ (Tezos) | | |
