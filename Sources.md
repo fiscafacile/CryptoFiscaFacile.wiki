@@ -19,7 +19,6 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Bittrex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les dépots/retraits | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les transactions liées à des assets délistés |
 | Blockchain.com (ex-blockchain.info) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | BTC markets | | |
-| BTG | [![Support](https://img.shields.io/badge/support-manuel-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | Bybit | | |
 | CEX.io | | |
 | Coinbase | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
@@ -52,7 +51,6 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Kucoin | | |
 | Kyber Network | | |
 | Latoken | | |
-| Ledger Live | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
 | Liquid | | |
 | Litebit | | |
 | Local Bitcoin | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
@@ -61,8 +59,6 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Mercatox | | |
 | Monolith | | |
 | Mtgox | | |
-| Mycelium | [![Support](https://img.shields.io/badge/support-d%C3%A9pr%C3%A9ci%C3%A9-red)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
-| MyEtherwallet | | |
 | OKcoin | | |
 | OKEX | | ||
 | PAXOS | | |
@@ -86,11 +82,19 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | ---- | ---- |
 | ADA (Cardano) | | |
 | BSC (Binance Smart Chain) | | |
-| BTC (Bitcoin) | [![Dispo](https://img.shields.io/badge/Explorer-blockchain.com-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
-| CRO (Crypto.org Native Blockchain) | | |
+| BCH (Bitcoin Cash) | [![Dispo](https://img.shields.io/badge/Explorer-blockchain.com-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| BTC (Bitcoin) | [![Dispo](https://img.shields.io/badge/Explorer-blockstream.info-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
+| BTG (Bitcoin Gold) | [![Support](https://img.shields.io/badge/support-manuel-red.svg)](https://shields.io/) |
+| CRO (Crypto.org Chain) | | |
 | EOS (EOS blockchain) | | |
 | ETH (Ethereum) | [![Dispo](https://img.shields.io/badge/Explorer-etherscan.io-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/) |
 | KMD (Komodo) | | |
 | VET (VeChainThor) | | |
 | XLM (Stellar) | | |
 | XTZ (Tezos) | | |
+
+| Wallets | CSV |
+| ---- | ---- |
+| Ledger Live | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) |
+| Mycelium | [![Support](https://img.shields.io/badge/support-d%C3%A9pr%C3%A9ci%C3%A9-red)](https://shields.io/) |
+| MyEtherwallet | | |
