@@ -83,6 +83,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Wirex | | |
 | Xapo | | |
 | Yobit | | |
+| ZG.com | | |
 
 ### Blockchains
 
