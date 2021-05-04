@@ -74,6 +74,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | TXbit | | |
 | Upbit | | |
 | Uphold | | |
+| VantageFX | | |
 | Wirex | | |
 | Xapo | | |
 | Yobit | | |
