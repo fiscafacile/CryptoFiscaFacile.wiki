@@ -74,7 +74,6 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | TXbit | | |
 | Upbit | | |
 | Uphold | | |
-| VantageFX | | |
 | Wirex | | |
 | Xapo | | |
 | Yobit | | |
@@ -97,5 +96,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Wallets | CSV |
 | ---- | ---- |
 | Ledger Live | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) |
+| Metamask | | |
 | Mycelium | [![Support](https://img.shields.io/badge/support-d%C3%A9pr%C3%A9ci%C3%A9-red)](https://shields.io/) |
 | MyEtherwallet | | |
+| Trustwallet | | |
