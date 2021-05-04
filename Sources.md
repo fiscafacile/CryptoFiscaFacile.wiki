@@ -53,7 +53,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | IDAX | | |
 | IDEX | | |
 | Korbit | | |
-| Kraken | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
+| Kraken | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/) |
 | Kucoin | | |
 | Kyber Network | | |
 | Latoken | | |
