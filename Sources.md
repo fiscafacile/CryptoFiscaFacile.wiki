@@ -1,5 +1,9 @@
 Voila une liste des sources connues avec leur prise en charge par l'outil.
 
+**Légende :**
+`Dispo` indique la disponibilité pour l'implémentation de la source dans l'outil et son statut.
+`Support` indique à l'utilisateur final la prise en charge de la source ainsi que des détails spécifiques.
+
 | Plateforme | CSV | API |
 | ---- | ---- | ---- |
 | AscendEX (ex-BitMax) | | |
