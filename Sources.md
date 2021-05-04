@@ -1,7 +1,7 @@
 Voila une liste des sources connues avec leur prise en charge par l'outil.
 
 ### Statuts
-* `Dispo` indique la disponibilité pour l'implémentation de la source dans l'outil et son statut.
+* `Dispo` indique la disponibilité pour implémentation de la source dans l'outil et son statut.
 * `Support` indique à l'utilisateur final la prise en charge de la source ainsi que des détails spécifiques si besoin
 
 ### Exchanges
