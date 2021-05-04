@@ -1,8 +1,10 @@
 Voila une liste des sources connues avec leur prise en charge par l'outil.
 
-### **Statuts :**
+### Statuts
 `Dispo` indique la disponibilité pour l'implémentation de la source dans l'outil et son statut.
 `Support` indique à l'utilisateur final la prise en charge de la source ainsi que des détails spécifiques si besoin
+
+### Exchanges
 
 | Plateforme | CSV | API |
 | ---- | ---- | ---- |
@@ -82,6 +84,8 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Xapo | | |
 | Yobit | | |
 
+### Blockchains
+
 | Blockchain | API |
 | ---- | ---- |
 | ADA (Cardano) | | |
@@ -96,6 +100,8 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | VET (VeChainThor) | | |
 | XLM (Stellar) | | |
 | XTZ (Tezos) | | |
+
+### Wallets
 
 | Wallets | CSV |
 | ---- | ---- |
