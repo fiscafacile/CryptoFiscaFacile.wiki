@@ -23,12 +23,12 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Bitrue | | |
 | Bitstamp | | |
 | Bittrex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les dépots/retraits | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les transactions liées à des assets délistés |
-| Blockchain.com (ex-blockchain.info) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| Blockchain.com (ex-blockchain.info) | | |
 | BTC markets | | |
 | Bybit | | |
 | CEX.io | | |
 | Coinbase | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
-| Coinbase Pro | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-NON-red.svg)](https://shields.io/) |
+| Coinbase Pro | | |
 | Coin Bene | | |
 | Coinex | | |
 | Coinlist | | |
