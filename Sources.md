@@ -21,6 +21,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Bitmex | | |
 | Bitpanda | | |
 | Bitrue | | |
+| Bitso | | |
 | Bitstamp | | |
 | Bittrex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les dépots/retraits | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les transactions liées à des assets délistés |
 | Blockchain.com (ex-blockchain.info) | | |
@@ -42,6 +43,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Crypto.com (Desktop Exchange) | [![Dispo](https://img.shields.io/badge/Dispo-Partielle-yellow.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-avanc%C3%A9-green.svg)](https://shields.io/)<br>Manipulation spéciale pour avoir toutes les infos. | [![Dispo](https://img.shields.io/badge/Dispo-Partielle-yellow.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>Les dépots/retraits demandent une autorisation de clé API particulière.<br>Les temps d'accès aux Spot Trades sont long.<br>Indisponibilité des Stakes/Syndicate/Supercharger. |
 | Cryptonator | | |
 | Deribit | | |
+| Digifinex | | |
 | eToro | | |
 | FTX | | |
 | Gate.io | | |
@@ -65,6 +67,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Mercatox | | |
 | Monolith | | |
 | Mtgox | | |
+| NiceHash | | |
 | OKcoin | | |
 | OKEX | | ||
 | PAXOS | | |
@@ -83,6 +86,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Wirex | | |
 | Xapo | | |
 | Yobit | | |
+| ZB | | |
 | ZG.com | | |
 
 ### Blockchains
