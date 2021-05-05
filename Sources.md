@@ -49,7 +49,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Gemini | | |
 | Graviex | | |
 | Huobi Global | | |
-| HitBTC | | |
+| HitBTC | | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-en%20cours-orange.svg)](https://shields.io/) |
 | IDAX | | |
 | IDEX | | |
 | Korbit | | |
