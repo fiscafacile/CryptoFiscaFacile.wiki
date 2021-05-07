@@ -45,6 +45,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Deribit | | |
 | Digifinex | | |
 | eToro | | |
+| Freewallet | | |
 | FTX | | |
 | Gate.io | | |
 | Gatehub | | |
