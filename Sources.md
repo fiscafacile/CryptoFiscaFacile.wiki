@@ -1,4 +1,4 @@
-Voila une liste des sources connues avec leur prise en charge par l'outil.
+Vous trouverez ci-dessous une liste des sources connues avec leur niveau prise en charge par l'outil.
 
 ### Statuts
 * `Dispo` indique la disponibilité pour implémentation de la source dans l'outil et son statut.
