@@ -22,7 +22,7 @@ Voila une liste des sources connues avec leur prise en charge par l'outil.
 | Bitpanda | | |
 | Bitrue | | |
 | Bitso | | |
-| Bitstamp | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | |
+| Bitstamp | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) |
 | Bittrex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les dépots/retraits | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/)<br>manque les transactions liées à des assets délistés |
 | Blockchain.com (ex-blockchain.info) | | |
 | BTC markets | | |
