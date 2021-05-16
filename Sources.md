@@ -10,7 +10,7 @@ Vous trouverez ci-dessous une liste des sources connues avec leur niveau prise e
 | ---- | ---- | ---- |
 | AscendEX (ex-BitMax) | | |
 | Bibox | | |
-| Binance | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/)<br>peut être amélioré pour ajouter des frais de retrait | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-En%20cours-yellow.svg)](https://shields.io/) |
+| Binance | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-l%C3%A9ger-yellow.svg)](https://shields.io/)<br>peut être amélioré pour ajouter des frais de retrait | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Bon-blue.svg)](https://shields.io/) |
 | Bitbay | | |
 | Bitcoin.com | | |
 | Bitfinex | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
