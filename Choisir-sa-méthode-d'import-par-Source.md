@@ -36,3 +36,10 @@ L'API et le CSV de Bittrex se complètent donc afin d'être totalement exhaustif
 | CSV Transfers | Deposit | Withdrawal | | | | | |
 
 *si votre clé API a les droits "Withdrawal"
+
+# Kraken
+
+| Method | Deposits | Withdrawals | Exchanges | Forks/Airdrop |
+| ---- | ---- | ---- | ---- | ---- |
+| CSV | Deposit | Withdrawal | Trades | Transfers |
+| API | Deposit | Withdrawal | Trades |  |
