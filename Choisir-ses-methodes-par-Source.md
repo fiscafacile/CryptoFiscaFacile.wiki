@@ -17,7 +17,7 @@
 | Method | Deposits | Withdrawals | Exchanges |
 | ---- | ---- | ---- | ---- |
 | API | Deposit | Withdrawal | Trades (manque assets délistés) |
-| CSV | | | Buy/Sell (contient les assets délistés) |
+| CSV | | | Trades (contient les assets délistés) |
 
 L'API et le CSV de Bittrex se complètent donc afin d'être totalement exhaustifs. La gestion des doublons entre les trades de l'API et les trades du CSV est gérée.
 
