@@ -16,7 +16,7 @@
 
 | Method | Deposits | Withdrawals | Exchanges |
 | ---- | ---- | ---- | ---- |
-| API | Deposit | Withdrawal | Trades |
+| API | Deposit | Withdrawal | Trades (manque assets délistés) |
 | CSV | | | Buy/Sell |
 
 # Crypto.com APP
