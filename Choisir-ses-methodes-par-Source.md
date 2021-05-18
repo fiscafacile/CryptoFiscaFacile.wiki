@@ -8,8 +8,8 @@
 
 | Method | Deposits | Withdrawals | Exchanges |
 | ---- | ---- | ---- | ---- |
-| API | Deposit | Withdrawal | market trade |
-| CSV | Deposit | Withdrawal | Market Buy/Sell |
+| API | Deposit | Withdrawal | Trades |
+| CSV | Deposit | Withdrawal | Trades |
 
 
 # Bittrex
