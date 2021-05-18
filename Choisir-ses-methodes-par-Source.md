@@ -4,12 +4,20 @@
 | ---- | ---- | ---- | ---- | ---- |
 | CSV | Deposit | Withdrawal | Exchange / Transfer / Settlement / Trading fees | fork credit/clear |
 
-# Bitfinex
+# Bitstamp
 
 | Method | Deposits | Withdrawals | Exchanges |
 | ---- | ---- | ---- | ---- |
 | API | Deposit | Withdrawal | market trade |
 | CSV | Deposit | Withdrawal | Market Buy/Sell |
+
+
+# Bittrex
+
+| Method | Deposits | Withdrawals | Exchanges |
+| ---- | ---- | ---- | ---- |
+| API | Deposit | Withdrawal | Trades |
+| CSV | | | Buy/Sell |
 
 # Crypto.com APP
 
