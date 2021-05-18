@@ -31,8 +31,6 @@
 | ---- | ---- | ---- | ---- | ---- | ---- | ---- | ---- |
 | JSON | Deposit | Withdrawal | Syndicate | Rebate on Fee paid | CRO Stake Interest / Soft Stake Interest | Trade Commission / Referral Bonus / Signup Bonus | Supercharger Reward |
 | API | Deposit* | Withdrawal* | Spot Trades | | | | |
-| CSV Stake | | | | | Stake Interest | | |
-| CSV Supercharger | | | | | | | Supercharger Reward |
-| CSV Transfer | Deposit | Withdrawal | | | | | |
+| CSV Transfers | Deposit | Withdrawal | | | | | |
 
 *si votre clé API a les droits "Withdrawal"
