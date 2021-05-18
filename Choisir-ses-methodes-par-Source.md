@@ -1,3 +1,16 @@
+# Bitfinex
+
+| Method | Deposits | Withdrawals | Exchanges | Forks |
+| ---- | ---- | ---- | ---- | ---- |
+| CSV | Deposit | Withdrawal | Exchange / Transfer / Settlement / Trading fees | fork credit/clear |
+
+# Bitfinex
+
+| Method | Deposits | Withdrawals | Exchanges |
+| ---- | ---- | ---- | ---- |
+| API | Deposit | Withdrawal | market trade |
+| CSV | Deposit | Withdrawal | Market Buy/Sell |
+
 # Crypto.com APP
 
 | Method | Deposits | Withdrawals | Exchanges | CashIn | CommercialRebates | Interests | Referrals | CashOut |
