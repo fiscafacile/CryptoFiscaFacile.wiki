@@ -13,4 +13,5 @@
 | CSV Stake | | | | | Stake Interest | | |
 | CSV Supercharger | | | | | | | Supercharger Reward |
 | CSV Transfer | Deposit | Withdrawal | | | | | |
+
 *si votre clé API a les droits "Withrawal"
