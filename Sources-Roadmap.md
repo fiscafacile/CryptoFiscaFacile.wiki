@@ -29,7 +29,7 @@ Vous trouverez ci-dessous une liste des sources connues avec leur niveau prise e
 | Bybit | | |
 | CEX.io | | |
 | Coinbase | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
-| Coinbase Pro | | |
+| Coinbase Pro | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-Pas%20Encore-red.svg)](https://shields.io/) |
 | Coin Bene | | |
 | Coinex | | |
 | Coinlist | | |
