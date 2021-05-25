@@ -83,7 +83,7 @@ Vous trouverez ci-dessous une liste des sources connues avec leur niveau prise e
 | Swissborg | | |
 | TXbit | | |
 | Upbit | | |
-| Uphold | | |
+| Uphold | [![Dispo](https://img.shields.io/badge/Dispo-OUI-green.svg)](https://shields.io/) [![Support](https://img.shields.io/badge/Support-bon-blue.svg)](https://shields.io/) | |
 | Wirex | | |
 | Xapo | | |
 | Yobit | | |
